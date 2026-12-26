@@ -22,6 +22,8 @@ html{background:var(--paper);-webkit-text-size-adjust:none;text-size-adjust:none
 body{margin:0;color:var(--ink);font:17px/1.6 var(--sans)}
 .bar{position:sticky;top:0;z-index:1;background:var(--green);color:#fff;font-weight:600;font-size:14px;line-height:32px;padding:calc(8px + env(safe-area-inset-top,0px)) var(--sr) 8px var(--sl);display:flex;align-items:center;gap:12px}
 .bar .nm{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .let{flex:none;margin-left:auto;height:32px;padding:0 14px;border:1px solid #fff;border-radius:6px;font:600 13px/30px var(--sans);color:#fff;text-decoration:none}
+.bar .let:hover{background:#fff;color:var(--green)}
 .hs{flex:none;width:34px;height:32px;padding:0;display:grid;place-items:center;color:#fff;background:transparent;border:1px solid #fff;border-radius:6px;cursor:pointer}
 .hs svg{width:20px;height:20px;display:block}
 .hs[aria-expanded="true"]{background:#fff;color:var(--green)}
@@ -52,12 +54,14 @@ h3{font-size:1.1rem;line-height:1.4;margin:0;color:var(--green);text-wrap:balanc
 .about{border-top:1px solid var(--rule);padding-top:24px;margin-top:0;display:grid;grid-template-columns:300px minmax(0,1fr);gap:8px 56px}
 .about a,.data a{color:var(--green);font-weight:600}
 a:focus-visible,button:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+@media(max-width:480px){.bar .nm{font-size:13px;line-height:16px}.bar .nm span{display:block}}
 @media(max-width:760px){main{padding-top:28px}.book,.part,.about{grid-template-columns:minmax(0,1fr)}.book{gap:24px}.book img{width:190px}section{margin-top:40px}}
 </style>
 </head>
 <body>
 <header class="bar notranslate" translate="no"><button type="button" class="hs" aria-expanded="false" aria-controls="hsm" aria-label="Le tre opere" title="Le tre opere"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg></button>
-<span class="nm">Introduzione alla Scienza dello Spirito</span>
+<span class="nm">Introduzione alla <span>Scienza dello Spirito</span></span>
+<a class="let" href="leggi/" data-goatcounter-click="libro: Lettura" data-goatcounter-title="libro: Lettura">Lettura</a>
 <nav class="hsm notranslate" id="hsm" translate="no" aria-label="Le tre opere" hidden>
 <a href="https://tonchime.github.io/poster-naturreiche/"><small>Poster</small>L’uomo e i regni della natura</a>
 <a href="https://tonchime.github.io/schema-universale/"><small>Poster</small>La costituzione dei mondi e dell’uomo</a>
