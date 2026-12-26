@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Leggi: Introduzione alla Scienza dello Spirito · Tony Chimento</title>
 <link rel="canonical" href="https://tonchime.github.io/libro/leggi/">
+<link rel="alternate" hreflang="it" href="https://tonchime.github.io/libro/leggi/">
+<link rel="alternate" hreflang="de" href="https://tonchime.github.io/libro/de/lesen/">
+<link rel="alternate" hreflang="en" href="https://tonchime.github.io/libro/en/read/">
 <style>
 @font-face{font-family:OS;src:url(../fonts/open-sans-latin-400-normal.woff2);font-weight:400;font-display:swap}
 @font-face{font-family:OS;src:url(../fonts/open-sans-latin-400-italic.woff2);font-weight:400;font-style:italic;font-display:swap}
@@ -71,12 +74,18 @@ figcaption{font-size:15px;font-weight:600;margin-top:8px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
 @media(max-width:600px){body{font-size:17px}main{padding-top:28px}h2{margin-top:48px}}
 @media print{.bar,.np{display:none}}
+.sp{flex:none;margin-left:auto;display:flex;border:1px solid #fff;border-radius:6px;overflow:hidden}
+.sp a{width:34px;height:30px;display:grid;place-items:center;color:#fff;text-decoration:none;font:600 13px/1 var(--sans)}
+.sp a+a{border-left:1px solid #fff}
+.sp a[aria-current]{background:#fff;color:var(--green)}
+@media(max-width:600px){.bar .nm{display:none}}
 </style>
 </head>
 <body>
 <header class="bar notranslate" translate="no"><button type="button" class="hs" aria-expanded="false" aria-controls="hsm" aria-label="Le tre opere" title="Le tre opere"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg></button>
 <button type="button" class="ix" aria-expanded="false" aria-controls="ixm">Indice</button>
 <span class="nm">Introduzione alla Scienza dello Spirito</span>
+<nav class="sp" aria-label="Lingua"><a href="../leggi/" hreflang="it" lang="it" aria-label="Italiano" aria-current="page">IT</a><a href="../de/lesen/" hreflang="de" lang="de" aria-label="Deutsch" data-goatcounter-click="libro, lettura: lingua DE">DE</a><a href="../en/read/" hreflang="en" lang="en" aria-label="English" data-goatcounter-click="libro, lettura: lingua EN">EN</a></nav>
 <nav class="hsm notranslate" id="hsm" translate="no" aria-label="Le tre opere" hidden>
 <a href="https://tonchime.github.io/poster-naturreiche/"><small>Poster</small>L’uomo e i regni della natura</a>
 <a href="https://tonchime.github.io/schema-universale/"><small>Poster</small>La costituzione dei mondi e dell’uomo</a>
@@ -608,6 +617,9 @@ if(a){e.preventDefault();if(a===cur)zu(true);else auf(a);return}
 if(!np.contains(e.target))zu();
 P.forEach(function(p){if(!p.m.hidden&&!p.m.contains(e.target)&&!p.b.contains(e.target))set(p,false)})});
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;zu(true);P.forEach(function(p){if(!p.m.hidden){set(p,false);p.b.focus()}})});
+// Beim Sprachwechsel im selben Kapitel bleiben
+document.querySelector('.sp').addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var k=null;
+document.querySelectorAll('main h2,main h3').forEach(function(x){if(x.getBoundingClientRect().top<innerHeight/2)k=x});a.href=a.href.split('#')[0]+(k?'#'+k.id:'')});
 // Besucherzähler: Kapitel einmal pro Besuch zählen, wenn es mindestens 10 Sekunden gelesen wird
 var K=[].slice.call(document.querySelectorAll('main h2:not(#note):not(#bibliografia),main h3')),vor=null,da={};
 setInterval(function(){if(document.hidden)return;var k=null;K.forEach(function(x){if(x.getBoundingClientRect().top<innerHeight/2)k=x});
