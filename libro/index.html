@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="text-scale" content="scale">
 <title>Introduzione alla Scienza dello Spirito per atei, agnostici e razionalisti · Tony Chimento</title>
 <meta name="description" content="Il libro di Tony Chimento sull’azione libera, sui confini della scienza e sulla natura della percezione e del colore, a partire da Rudolf Steiner.">
 <link rel="canonical" href="https://tonchime.github.io/libro/">
@@ -21,21 +22,21 @@
 :root{--paper:#fffdf7;--ink:#162f33;--muted:#506467;--green:#006248;--brown:#8a5020;--rule:#d8ddd3;--sans:OS,"Open Sans",system-ui,sans-serif;color-scheme:light;
  --sl:max(16px,env(safe-area-inset-left,0px));--sr:max(16px,env(safe-area-inset-right,0px))}
 *{box-sizing:border-box}
-html{background:var(--paper);-webkit-text-size-adjust:none;text-size-adjust:none}
-body{margin:0;color:var(--ink);font:17px/1.6 var(--sans)}
-.bar{position:sticky;top:0;z-index:1;background:var(--green);color:#fff;font-weight:600;font-size:14px;line-height:32px;padding:calc(8px + env(safe-area-inset-top,0px)) var(--sr) 8px var(--sl);display:flex;align-items:center;gap:12px}
+html{background:var(--paper);-webkit-text-size-adjust:100%;text-size-adjust:auto}
+body{margin:0;color:var(--ink);font:1.125rem/1.6 var(--sans)}
+.bar{position:sticky;top:0;z-index:1;background:var(--green);color:#fff;font-weight:600;font-size:min(.875rem,17px);line-height:32px;padding:calc(8px + env(safe-area-inset-top,0px)) var(--sr) 8px var(--sl);display:flex;align-items:center;gap:12px}
 .bar .nm{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar .let{flex:none;margin-left:auto;height:32px;padding:0 14px;border:1px solid #fff;border-radius:6px;font:600 13px/30px var(--sans);color:#fff;text-decoration:none}
+.bar .let{flex:none;margin-left:auto;height:32px;padding:0 14px;border:1px solid #fff;border-radius:6px;font:600 min(.8125rem,16px)/30px var(--sans);color:#fff;text-decoration:none}
 .bar .let:hover{background:#fff;color:var(--green)}
 .hs{flex:none;width:34px;height:32px;padding:0;display:grid;place-items:center;color:#fff;background:transparent;border:1px solid #fff;border-radius:6px;cursor:pointer}
 .hs svg{width:20px;height:20px;display:block}
 .hs[aria-expanded="true"]{background:#fff;color:var(--green)}
 .hsm{position:absolute;left:var(--sl);top:100%;margin-top:4px;width:min(23em,calc(100vw - 32px));background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.22);padding:4px 0}
 .hsm[hidden]{display:none}
-.hsm a{display:block;padding:10px 16px;color:var(--green);text-decoration:none;font:600 15px/1.35 var(--sans)}
+.hsm a{display:block;padding:10px 16px;color:var(--green);text-decoration:none;font:600 .9375rem/1.35 var(--sans)}
 .hsm a+a{border-top:1px solid var(--rule)}
 .hsm a:hover,.hsm a[aria-current]{background:#eef2ec}
-.hsm small{display:block;font-size:13px;color:var(--brown)}
+.hsm small{display:block;font-size:.8125rem;color:var(--brown)}
 main{max-width:1000px;margin:0 auto;padding:48px var(--sr) calc(56px + env(safe-area-inset-bottom,0px)) var(--sl)}
 .book{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:start}
 .book img{display:block;width:100%;height:auto}
@@ -44,11 +45,11 @@ h1{font-size:clamp(1.65rem,1.2rem + 1.9vw,2.4rem);line-height:1.2;font-weight:70
 .by{margin:8px 0 24px;color:var(--muted)}
 p{margin:0 0 14px;max-width:38em}
 .act{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
-.buy{font-weight:600;font-size:16px;line-height:22px;color:#fff;background:var(--green);border:1px solid var(--green);border-radius:6px;padding:12px 20px;text-decoration:none}
+.buy{font-weight:600;font-size:1rem;line-height:1.375;color:#fff;background:var(--green);border:1px solid var(--green);border-radius:6px;padding:12px 20px;text-decoration:none}
 .buy:hover{background:var(--paper);color:var(--green)}
 .buy.alt{background:var(--paper);color:var(--green)}
 .buy.alt:hover{background:var(--green);color:#fff}
-.data{font-size:14px;color:var(--muted);margin:0}
+.data{font-size:.875rem;color:var(--muted);margin:0}
 section{margin-top:56px}
 h2{font-size:1.45rem;line-height:1.3;margin:0 0 8px}
 .part{display:grid;grid-template-columns:300px minmax(0,1fr);gap:8px 56px;padding:24px 0;border-top:1px solid var(--rule)}
@@ -57,10 +58,12 @@ h3{font-size:1.1rem;line-height:1.4;margin:0;color:var(--green);text-wrap:balanc
 .about{border-top:1px solid var(--rule);padding-top:24px;margin-top:0;display:grid;grid-template-columns:300px minmax(0,1fr);gap:8px 56px}
 .about a,.data a{color:var(--green);font-weight:600}
 a:focus-visible,button:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
-@media(max-width:480px){.bar .nm{font-size:13px;line-height:16px}.bar .nm span{display:block}}
+@media(max-width:480px){.bar .nm{font-size:min(.8125rem,16px);line-height:1.2}.bar .nm span{display:block}}
 @media(max-width:760px){main{padding-top:28px}.book,.part,.about{grid-template-columns:minmax(0,1fr)}.book{gap:24px}.book img{width:190px}section{margin-top:40px}}
+h1,h2,h3,.sub{overflow-wrap:break-word}
+@media(max-width:19em){h1,h2,h3,.sub{-webkit-hyphens:auto;hyphens:auto}}
 .sp{flex:none;display:flex;border:1px solid #fff;border-radius:6px;overflow:hidden}
-.sp a{width:34px;height:30px;display:grid;place-items:center;color:#fff;text-decoration:none;font:600 13px/1 var(--sans)}
+.sp a{width:34px;height:30px;display:grid;place-items:center;color:#fff;text-decoration:none;font:600 min(.8125rem,16px)/1 var(--sans)}
 .sp a+a{border-left:1px solid #fff}
 .sp a[aria-current]{background:#fff;color:var(--green)}
 .bar .let{margin-left:0}
