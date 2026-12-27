@@ -75,6 +75,8 @@ figcaption{font-size:.9375rem;font-weight:600;margin-top:8px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
 @media(max-width:600px){main{padding-top:28px}h2{margin-top:48px}}
 @media print{.bar,.np{display:none}}
+.bar{flex-wrap:wrap}
+p:has(>math[display="block"]){overflow-x:auto;overflow-y:hidden}
 h1,h2,h3,.sub{overflow-wrap:break-word}
 @media(max-width:19em){h1,h2,h3,.sub{-webkit-hyphens:auto;hyphens:auto}}
 .sp{flex:none;margin-left:auto;display:flex;border:1px solid #fff;border-radius:6px;overflow:hidden}
